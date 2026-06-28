@@ -1,0 +1,10 @@
+ĐỒ ÁN TRÍ TUỆ NHÂN TẠO
+Sinh viên: Trần Mạnh Hùng
+MSSV: 2351267264
+
+Link dataset/source đầy đủ:
+https://drive.google.com/file/d/1lAyR0dcFvkuGhsqHGwc2mI7cpG37P3Vf/view?usp=drive_link
+
+Ghi chú:
+Do dung lượng CD thông thường chỉ khoảng 650–700 MB, thư mục dataset đầy đủ không được lưu trực tiếp trong CD.
+Bản CD đã bao gồm code, notebook output, báo cáo, kết quả thí nghiệm và model YOLOv8m dùng để chạy app demo.

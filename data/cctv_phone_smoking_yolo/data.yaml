@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names: ['dien_thoai', 'thuoc_la']
+
+roboflow:
+  workspace: trn-mnh-hng
+  project: merged_cctv_closeup
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/trn-mnh-hng/merged_cctv_closeup/dataset/3

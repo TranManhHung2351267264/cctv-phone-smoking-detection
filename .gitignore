@@ -1,0 +1,35 @@
+# Dataset
+data/images/
+data/labels/
+data/train/
+data/valid/
+data/test/
+*.zip
+*.rar
+*.7z
+
+# Video demo dung lượng lớn
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Python và Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Kết quả và bộ nhớ tạm
+runs/
+logs/
+cache/
+*.log
+
+# File hệ thống
+Thumbs.db
+.DS_Store
+
+# Thông tin bí mật
+.streamlit/secrets.toml

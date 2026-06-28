@@ -1,0 +1,13 @@
+{
+  "selected_model": "YOLOv8m",
+  "selection_reason": "Highest recorded mAP50-95, fastest recorded benchmark and smallest deployment file.",
+  "accuracy_winner": "YOLOv8m",
+  "speed_winner": "YOLOv8m",
+  "smallest_model": "YOLOv8m",
+  "limitations": [
+    "YOLOv8m was trained for 80 epochs; RT-DETR-L and Faster R-CNN for 10 epochs.",
+    "The saved YOLO test output contains 5 fewer annotations than the current test set.",
+    "Speed benchmarks were not produced by one identical benchmark harness.",
+    "Faster R-CNN metrics use TorchMetrics on the COCO-format export; YOLO models use Ultralytics metrics."
+  ]
+}

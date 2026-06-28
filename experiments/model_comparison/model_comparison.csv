@@ -1,0 +1,4 @@
+﻿model,epochs,test_images,test_instances,precision,recall,map50,map50_95,latency_ms,fps,benchmark_images,metric_source,model_size_mb,accuracy_rank,speed_rank
+YOLOv8m,80,1172,1351,0.9526,0.936,0.9494,0.6739,33.6,29.8,50,Notebook 01 - test V3,49.624406814575195,1,1
+RT-DETR-L,10,1172,1356,0.8977848898,0.8809076606,0.9092439579,0.5583258992,51.11,19.57,50,Notebook 02 - test V3,63.1476411819458,3,2
+Faster R-CNN ResNet50-FPN v2,10,1172,1356,,,0.9290654063224792,0.5879572033882141,120.6574821472168,8.287923651347858,100,TorchMetrics CSV - test V3,329.63094997406006,2,3
